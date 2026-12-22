@@ -1,0 +1,1 @@
+<Application x:Class="AirLink.Desktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" StartupUri="MainWindow.xaml"><Application.Resources><SolidColorBrush x:Key="Ink" Color="#20242B"/><SolidColorBrush x:Key="Accent" Color="#2D8CFF"/></Application.Resources></Application>
