@@ -1,4 +1,4 @@
-name: Build AirLink Windows Desktop
+name: .github/workflows/build-windows.yml
 on:
   workflow_dispatch:
   push:
