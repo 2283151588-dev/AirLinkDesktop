@@ -17,7 +17,7 @@
     <Button Content="复制连接地址" Click="CopyUrl_Click" Padding="10,8" Margin="0,12,0,0"/>
    </StackPanel></Border>
    <Border Grid.Column="2" Background="White" CornerRadius="14" Padding="20"><Grid>
-    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="2*"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="2*"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
     <TextBlock Text="文件管理" FontSize="19" FontWeight="SemiBold"/>
     <WrapPanel Grid.Row="1" Margin="0,14,0,14">
      <Button Content="添加文件并发送到手机" Click="AddFiles_Click" Padding="15,10" Background="#2D8CFF" Foreground="White" BorderThickness="0" FontSize="14"/>
@@ -33,7 +33,7 @@
       <DataGridTextColumn Header="修改时间" Binding="{Binding ModifiedText}" Width="160"/>
      </DataGrid.Columns>
     </DataGrid>
-    <TextBlock Grid.Row="3" Text="传输记录" FontWeight="SemiBold" Margin="0,12,0,6"/><ListBox x:Name="LogList" Grid.Row="4" Margin="0,0,0,8" BorderThickness="0" Background="#F7F8FA"/><StackPanel Grid.Row="5" Margin="0,4,0,8"><TextBlock x:Name="TransferText" Text="等待传输任务" Foreground="#4C5968" Margin="0,0,0,5"/><ProgressBar x:Name="TransferBar" Height="12" Minimum="0" Maximum="100" Value="0"/><TextBlock x:Name="CountText" Text="待发送/已发送：0 个 · 电脑已接收：0 个" Foreground="#687383" Margin="0,7,0,0"/></StackPanel>
+    <TextBlock Grid.Row="3" Text="传输记录" FontWeight="SemiBold" Margin="0,12,0,6"/><ListBox x:Name="LogList" Grid.Row="4" Margin="0,0,0,8" BorderThickness="0" Background="#F7F8FA"/><DockPanel Grid.Row="5"><TextBlock x:Name="CountText" Text="手机可下载：0 个 · 电脑已接收：0 个" Foreground="#687383" VerticalAlignment="Center"/></DockPanel>
    </Grid></Border>
   </Grid>
   <TextBlock Grid.Row="2" Text="文件由 AirLink 自动保存在 Windows 用户数据目录。仅建议在可信的家庭/办公局域网使用。" Foreground="#7B8490" FontSize="12" HorizontalAlignment="Right"/>
